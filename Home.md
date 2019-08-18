@@ -2,6 +2,6 @@
 
 ### Subjects:
 * [User Info](https://github.com/SorenZ/Alamut.AspNet/wiki/User-Info)
-* Distributed Caching Extensions
+* [Distributed Caching Extensions](https://github.com/SorenZ/Alamut.AspNet/wiki/Distributed-Cache-Extensions)
 * Session Extensions
 * MediatR Caching Behavior  
