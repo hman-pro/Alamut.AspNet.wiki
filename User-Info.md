@@ -11,14 +11,16 @@ provided information by [IUserInfo](https://github.com/SorenZ/Alamut.DotNet/blob
 * GivenName (user friendly-name) 
 
 ## Setting up
-Reference DI extension package: `dotnet add package Alamut.Extensions.Microsoft.DependencyInjection`
+Reference DI extension package:  
+`dotnet add package Alamut.Extensions.Microsoft.DependencyInjection`
 
 Dependency Injection registration:
 ```csharp
 services.AddUserInfo();
 ```
 ## Usage
-In order to use it in Domain or Application Layer first reference the interface: `dotnet add package Alamut.Abstractions`
+In order to use it in Domain or Application Layer first reference the interface:  
+`dotnet add package Alamut.Abstractions`
 
 and inject it wherever you need that information: 
 ```csharp
