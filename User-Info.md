@@ -2,7 +2,7 @@
 _There are times when in heart of your codebase you need a piece of information about current user (userId, userIp, ...).  
 This library makes it easy for you._
 
-provided information by [IUserInfo](https://github.com/SorenZ/Alamut.DotNet/blob/master/src/Alamut.Abstractions/Principal/IUserInfo.cs):
+provided information by [IUserInfo](https://github.com/SorenZ/Alamut.Abstractions/blob/master/src/Alamut.Abstractions/Principal/IUserInfo.cs):
 * UserName
 * UserId
 * GetClientIpAddress
