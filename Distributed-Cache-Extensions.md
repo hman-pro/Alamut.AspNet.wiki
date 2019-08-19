@@ -89,7 +89,7 @@ _The purpose of this Extension class is to make it easy to use Distributed-Cachi
             Func<T> factory,
             TimeSpan? slidingExpiration = null,
             TimeSpan? absoluteExpirationRelativeToNow = null,
-            DateTimeOffset? absoluteExpiration = null) where T : class`
+            DateTimeOffset? absoluteExpiration = null)`
 * `Task<T> GetOrCreateAsync<T>(this IDistributedCache cache,
             string key,
             Func<Task<T>> factory,
