@@ -16,7 +16,7 @@ You should install [Alamut.Extensions.Caching with NuGet](https://www.nuget.org/
     
 Or via the .NET Core command-line interface:
 
-    Dotnet adds package Alamut.Extensions.Caching
+    dotnet add package Alamut.Extensions.Caching
 
 Either commands, from Package Manager Console or .NET Core CLI, will download and install all required dependencies.
 
