@@ -4,7 +4,7 @@ This library fills in the gaps of not-implemented methods of [IDistributed-Cache
 
 [IDistributed-Cache](https://github.com/aspnet/Extensions/blob/master/src/Caching/Abstractions/src/IDistributedCache.cs) gets and sets arrays of the byte as a basic data structure and for converting all kinds of other data-types (to and from bytes) we use [MessagePack](https://github.com/neuecc/MessagePack-CSharp) (for object data-type) and [BitConverter](https://docs.microsoft.com/en-us/dotnet/api/system.bitconverter?view=netcore-2.2) (for primitive data-types).
 
-> The extremely fast [MessagePack](http://msgpack.org/) serializer for C#. It is 10x faster than [MsgPack-Cli](https://github.com/msgpack/msgpack-cli) and outperforms other C# serializers. MessagePack for C# also ships with built-in support for LZ4 compression - an extremely fast compression algorithm. Performance is important, particularly in applications like game development, distributed computing, microservice architecture, and caching.  
+> The extremely fast [MessagePack](http://msgpack.org/) serializer for C#. It is 10x faster than [MsgPack-Cli](https://github.com/msgpack/msgpack-cli) and outperforms other C# serializers. MessagePack for C# also ships with built-in support for LZ4 compression - a high-speed compression algorithm. Performance is important, particularly in applications like game development, distributed computing, microservice architecture, and caching.  
 
 ***
 
@@ -14,9 +14,9 @@ You should install [Alamut.Extensions.Caching with NuGet](https://www.nuget.org/
 
     Install-Package Alamut.Extensions.Caching
     
-Or via the .NET Core command line interface:
+Or via the .NET Core command-line interface:
 
-    dotnet add package Alamut.Extensions.Caching
+    Dotnet adds package Alamut.Extensions.Caching
 
 Either commands, from Package Manager Console or .NET Core CLI, will download and install all required dependencies.
 
@@ -139,4 +139,3 @@ Assert.Equal(expected, _cache.Get<RefTypeObject>(key));
 
 
 ***
-
