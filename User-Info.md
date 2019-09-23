@@ -12,7 +12,7 @@ provided information by [IUserInfo](https://github.com/SorenZ/Alamut.Abstraction
 
 ## Setting up
 Reference DI extension package:  
-`dotnet add package Alamut.Extensions.Microsoft.DependencyInjection`
+`dotnet add package Alamut.AspNet.DependencyInjection`
 
 Dependency Injection registration:
 ```csharp
