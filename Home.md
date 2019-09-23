@@ -2,5 +2,5 @@
 
 ### Subjects:
 * [User Info](https://github.com/SorenZ/Alamut.AspNet/wiki/User-Info)
-* [Distributed Caching Extensions](https://github.com/SorenZ/Alamut.AspNet/wiki/Distributed-Cache-Extensions)
-* [Session Extensions](https://github.com/SorenZ/Alamut.AspNet/wiki/Session-Extensions) 
+* [~~Distributed Caching Extensions~~](https://github.com/SorenZ/Alamut.Extensions/wiki/Distributed-Cache-Extensions) (moved to extensions package)
+* [~~Session Extensions~~](https://github.com/SorenZ/Alamut.AspNet/wiki/Session-Extensions) (moved to extensions package)
