@@ -1,4 +1,6 @@
-## API-Exception-Handler-Middleware provide a global exception handling for API Actions
+## API-Exception-Handler-Middleware provides a global exception handling for API Actions
+It Helps you to globally cache APIs or Ajax-call exception and create a custom message for them.
+
 
 ### How to use it: 
 add the middleware to the Startup Configure method:   
@@ -68,11 +70,11 @@ app.UseApiExceptionHandler(new ApiExceptionHandlerOptions()
         }
         else
         {
-            return new Result
+            return // anonymous type
             {
-                Succeed = false,
-                Message = ex.Message,
-                StatusCode = 500,
+                succeed = false,
+                message = ex.Message,
+                statusCode = 500,
             };
         }
 
