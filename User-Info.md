@@ -9,6 +9,10 @@ provided information by [IUserInfo](https://github.com/SorenZ/Alamut.Abstraction
 * UserAgent
 * Name (user full-name)
 * GivenName (user friendly-name) 
+* UserAgent (for current request)
+* RequestPath (for current request)
+* RequestQueryString (for current request)
+* RequestMethod (cor current request)
 
 ## Setting up
 Reference DI extension package:  
