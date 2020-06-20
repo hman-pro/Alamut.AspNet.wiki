@@ -8,7 +8,7 @@ consider you have a `Foo` entry in your [appsettings.json](https://github.com/So
   }
 ```  
 
-and strong typed POCO which holds your configuration
+and a strong typed POCO which holds your configuration
 ```csharp
 public class Foo
 {
@@ -16,7 +16,7 @@ public class Foo
 }
 ```
 
-now you cand bind and inject it (as Singleton) with this extension:  
+now you can bind and inject it (as Singleton) with this extension:  
 ```csharp
 public class Startup
     {
