@@ -65,7 +65,7 @@ app.UseApiExceptionHandler(new ApiExceptionHandlerOptions()
             {
                 Succeed = false,
                 StatusCode = 500,
-                Message = fve.Errors.FirstOrDefault()?.ErrorMessage
+                Message = fve.Errors.Select(s => s.ErrorMessage).Aggregate((a, b) => $"{a}, {b}")
             };
         }
         else
